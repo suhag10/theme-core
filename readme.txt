@@ -24,12 +24,24 @@ assets/
     /css  Holds plugin CSS Files
     /img
     /fonts
-
+base/
+classes/
+    /Admin
+    /API
+    /Frontend
+    /Manager
+controls/
+includes/
+languages/
+sample-data/
+templates/
+    /Admin
 widgets/
     heading/
-    button/
+    wc-product/
+    wp-recent-post/
 
-load.php
+autoload.php
 index.php
 theme-core.php
 ```
@@ -43,8 +55,10 @@ theme-core.php
     * `/img` directory - Holds image assets
     * `/fonts` directory - Holds font files
 * `widgets` directory - Holds Plugin widgets
-    * `/theme-core.php` - Clone Widget demo Widget class
-* `load.php` - The plugin loads all files.
+    * `/heading/` - Holds the heading widget files
+    * `/wc-product/` - Holds the wc-product widget files
+    * `/wp-recent-post/` - Holds the wp-recent-post widget files
+* `autoload.php` - The plugin loads all files.
 * `index.php`	- Prevent direct access to directories
 * `theme-core.php`	- Main plugin file, used as a loader if plugin minimum requirements are met.
 
